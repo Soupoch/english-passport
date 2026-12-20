@@ -1,6 +1,6 @@
 // Service worker : garde l'appli et son contenu en cache pour qu'elle marche même sans réseau.
 // Stratégie : on répond tout de suite avec le cache, et on le met à jour en arrière-plan.
-const VERSION = "20261220-153822";
+const VERSION = "20261220-162309";
 const PREFIXE = "english-passport-";   // jamais « english-quest- » : ce sont les caches de l'ancienne appli
 const CACHE = PREFIXE + VERSION;
 // index.html contient toute l'appli (code, styles, polices) : voir front/vite.config.ts
