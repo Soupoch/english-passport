@@ -1,12 +1,12 @@
 // Service worker : garde l'appli et son contenu en cache pour qu'elle marche même sans réseau.
 // Stratégie : on répond tout de suite avec le cache, et on le met à jour en arrière-plan.
-const VERSION = "20261220-152103";
+const VERSION = "20261220-153822";
 const PREFIXE = "english-passport-";   // jamais « english-quest- » : ce sont les caches de l'ancienne appli
 const CACHE = PREFIXE + VERSION;
 // index.html contient toute l'appli (code, styles, polices) : voir front/vite.config.ts
 const FICHIERS = ["./", "index.html", "config.js", "manifest.webmanifest",
   "icone-180.png", "icone-192.png", "icone-512.png", "media/londres.jpg",
-  "audio/index.json",   // les sons eux-mêmes (audio/*.mp3) sont mis en cache au fur et à mesure de l'écoute
+  "img/histoires/index.json", "audio/index.json",   // les sons eux-mêmes (audio/*.mp3) sont mis en cache au fur et à mesure de l'écoute
   "lecons.json", "vocab.json", "verbes.json", "histoires.json", "cine.json"];
 
 self.addEventListener("install", e => {
