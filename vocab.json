@@ -28104,5 +28104,158 @@
    ]
   ],
   "niveau": "A2"
+ },
+ {
+  "pack": "Trouver son chemin",
+  "icone": "🧭",
+  "mots": [
+   [
+    "turn left",
+    "tourner à gauche",
+    "Turn left at the bank.",
+    "Tourne à gauche à la banque."
+   ],
+   [
+    "turn right",
+    "tourner à droite",
+    "Turn right after the bridge.",
+    "Tourne à droite après le pont."
+   ],
+   [
+    "go straight on",
+    "aller tout droit",
+    "Go straight on for two minutes.",
+    "Va tout droit pendant deux minutes."
+   ],
+   [
+    "far from",
+    "loin de",
+    "Is it far from here?",
+    "C'est loin d'ici ?"
+   ],
+   [
+    "close to",
+    "près de",
+    "My hotel is close to the beach.",
+    "Mon hôtel est près de la plage."
+   ],
+   [
+    "cross",
+    "traverser",
+    "Cross the road here.",
+    "Traverse la rue ici."
+   ],
+   [
+    "along",
+    "le long de",
+    "Walk along the river.",
+    "Marche le long de la rivière."
+   ],
+   [
+    "get lost",
+    "se perdre",
+    "I always get lost in this city.",
+    "Je me perds toujours dans cette ville."
+   ]
+  ],
+  "niveau": "A2"
+ },
+ {
+  "pack": "Encore des mots A1 (2)",
+  "icone": "🧺",
+  "mots": [
+   [
+    "train station",
+    "la gare",
+    "The train station is big.",
+    "La gare est grande."
+   ],
+   [
+    "on foot",
+    "à pied",
+    "I go to school on foot.",
+    "Je vais à l'école à pied."
+   ],
+   [
+    "traffic jam",
+    "l'embouteillage",
+    "There is a traffic jam.",
+    "Il y a un embouteillage."
+   ],
+   [
+    "listen to",
+    "écouter",
+    "I listen to music on the bus.",
+    "J'écoute de la musique dans le bus."
+   ],
+   [
+    "ticket office",
+    "la billetterie",
+    "The ticket office is closed.",
+    "La billetterie est fermée."
+   ],
+   [
+    "phone number",
+    "le numéro de téléphone",
+    "What's your phone number?",
+    "Quel est ton numéro ?"
+   ],
+   [
+    "voice message",
+    "le message vocal",
+    "I left you a voice message.",
+    "Je t'ai laissé un message vocal."
+   ],
+   [
+    "closed",
+    "fermé",
+    "The museum is closed today.",
+    "Le musée est fermé aujourd'hui."
+   ],
+   [
+    "tonight",
+    "ce soir",
+    "What are you doing tonight?",
+    "Qu'est-ce que tu fais ce soir ?"
+   ]
+  ],
+  "niveau": "A1"
+ },
+ {
+  "pack": "Encore des mots A2 (2)",
+  "icone": "🧺",
+  "mots": [
+   [
+    "doorbell",
+    "la sonnette",
+    "The doorbell doesn't work.",
+    "La sonnette ne marche pas."
+   ],
+   [
+    "lost",
+    "perdu",
+    "I'm lost. Can you help me?",
+    "Je suis perdu. Vous pouvez m'aider ?"
+   ],
+   [
+    "steal",
+    "voler (dérober)",
+    "Someone stole my bag.",
+    "Quelqu'un a volé mon sac."
+   ],
+   [
+    "first aid",
+    "les premiers secours",
+    "Do you know first aid?",
+    "Tu connais les premiers secours ?"
+   ],
+   [
+    "embassy",
+    "l'ambassade",
+    "Go to the French embassy.",
+    "Va à l'ambassade de France."
+   ]
+  ],
+  "niveau": "A2"
  }
 ]
