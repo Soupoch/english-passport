@@ -6,8 +6,8 @@
    [
     "yes",
     "oui",
-    "Yes, I have seen one many times.",
-    "Oui, j'en ai vu un plusieurs fois."
+    "Yes, I like it.",
+    "Oui, j'aime bien."
    ],
    [
     "no",
@@ -90,8 +90,8 @@
    [
     "but",
     "mais",
-    "But you've never told me about this!",
-    "Mais tu ne m'as jamais dit ça !"
+    "I like tea, but not coffee.",
+    "J'aime le thé, mais pas le café."
    ],
    [
     "and",
@@ -157,8 +157,8 @@
    [
     "we",
     "nous",
-    "We should have told him the truth.",
-    "Nous aurions dû lui dire la vérité."
+    "We live in a small town.",
+    "Nous habitons dans une petite ville."
    ],
    [
     "they",
@@ -266,14 +266,14 @@
    [
     "have",
     "avoir",
-    "This is what I would have said.",
-    "C'est ce que j'aurais dit."
+    "I have two brothers.",
+    "J'ai deux frères."
    ],
    [
     "do",
     "faire (une action)",
-    "What do you think I've been doing?",
-    "Qu'est-ce que tu crois que j'étais en train de faire ?"
+    "What do you do on Sundays?",
+    "Qu'est-ce que tu fais le dimanche ?"
    ],
    [
     "say",
@@ -405,14 +405,14 @@
    [
     "feel",
     "ressentir",
-    "Have you told her how you feel?",
-    "Tu lui as dit ce que tu ressentais ?"
+    "I feel tired today.",
+    "Je me sens fatigué aujourd'hui."
    ],
    [
     "become",
     "devenir",
-    "Tell me what has become of him.",
-    "Dites-moi ce qu'il est devenu."
+    "She wants to become a doctor.",
+    "Elle veut devenir médecin."
    ],
    [
     "leave",
@@ -580,8 +580,8 @@
    [
     "never",
     "jamais",
-    "Are you sure you've never met him?",
-    "Es-tu sûr de ne l’avoir jamais rencontré ?"
+    "I never eat meat.",
+    "Je ne mange jamais de viande."
    ],
    [
     "often",
@@ -979,8 +979,8 @@
    [
     "book",
     "livre",
-    "You need not have bought the book.",
-    "Tu n'avais pas besoin d'acheter ce livre."
+    "This book is very good.",
+    "Ce livre est très bien."
    ],
    [
     "school",
@@ -1111,9 +1111,9 @@
    ],
    [
     "pain",
-    "douleur",
-    "How long have you had this pain?",
-    "Depuis combien de temps as-tu cette douleur ?"
+    "douleur (pas « pain »)",
+    "I have a pain in my back.",
+    "J'ai mal au dos."
    ],
    [
     "doctor",
@@ -1130,8 +1130,8 @@
    [
     "thirsty",
     "assoiffé",
-    "They were very tired, hungry, and thirsty that night.",
-    "Ils étaient très fatigués, affamés et assoiffés cette nuit-là."
+    "I'm thirsty. Can I have some water?",
+    "J'ai soif. Je peux avoir de l'eau ?"
    ],
    [
     "sleep",
@@ -1208,7 +1208,9 @@
    ],
    [
     "quest",
-    "quête"
+    "quête",
+    "Our hero starts a new quest.",
+    "Notre héros commence une nouvelle quête."
    ],
    [
     "skill",
@@ -1242,7 +1244,9 @@
    ],
    [
     "spawn",
-    "apparaître"
+    "apparaître",
+    "The enemies spawn near the castle.",
+    "Les ennemis apparaissent près du château."
    ],
    [
     "kill",
@@ -1252,7 +1256,9 @@
    ],
    [
     "upgrade",
-    "améliorer"
+    "améliorer",
+    "I want to upgrade my sword.",
+    "Je veux améliorer mon épée."
    ],
    [
     "inventory",
@@ -1294,8 +1300,8 @@
    [
     "story",
     "histoire",
-    "You will have heard this story before.",
-    "Vous aurez déjà entendu cette histoire."
+    "Tell me a story, please.",
+    "Raconte-moi une histoire, s'il te plaît."
    ],
    [
     "scene",
@@ -1372,8 +1378,8 @@
    [
     "truth",
     "vérité",
-    "You should have told him the truth.",
-    "Tu aurais dû lui dire la vérité."
+    "Tell me the truth.",
+    "Dis-moi la vérité."
    ],
    [
     "kiss",
@@ -1626,8 +1632,8 @@
    [
     "subject",
     "matière",
-    "English has become my favourite subject.",
-    "L'anglais est devenu ma matière préférée."
+    "English is my favourite subject.",
+    "L'anglais est ma matière préférée."
    ],
    [
     "grade",
@@ -1905,8 +1911,8 @@
    [
     "weather",
     "météo",
-    "The weather has been good until today.",
-    "La météo était bonne jusqu'à aujourd'hui."
+    "The weather is nice today.",
+    "Il fait beau aujourd'hui."
    ],
    [
     "sun",
@@ -2117,8 +2123,8 @@
    [
     "hundred",
     "cent",
-    "I've told you that a hundred times.",
-    "Je t'ai dit ça cent fois."
+    "There are a hundred people here.",
+    "Il y a cent personnes ici."
    ],
    [
     "thousand",
@@ -2141,8 +2147,8 @@
    [
     "number",
     "nombre",
-    "Have you learned the number by heart?",
-    "As-tu appris le nombre par cœur ?"
+    "What's your phone number?",
+    "Quel est ton numéro de téléphone ?"
    ],
    [
     "first",
@@ -2709,8 +2715,8 @@
    [
     "shoes",
     "chaussures",
-    "You have cleaned your shoes, haven't you?",
-    "N'as-tu pas nettoyé tes chaussures ?"
+    "I need new shoes.",
+    "J'ai besoin de nouvelles chaussures."
    ],
    [
     "socks",
@@ -2986,7 +2992,7 @@
    ],
    [
     "library",
-    "bibliothèque",
+    "bibliothèque (pas « librairie »)",
     "You'll find the book in the library.",
     "Vous trouverez le livre à la bibliothèque."
    ],
@@ -3452,8 +3458,8 @@
    [
     "full",
     "plein",
-    "Sorry, I've got my hands full now.",
-    "Désolé, j'ai les mains pleines à l'instant."
+    "The bus is full.",
+    "Le bus est plein."
    ],
    [
     "empty",
@@ -3615,8 +3621,8 @@
    [
     "worse",
     "pire",
-    "It could have been a lot worse.",
-    "Cela aurait pu être bien pire."
+    "The film is worse than the book.",
+    "Le film est pire que le livre."
    ],
    [
     "best",
@@ -3778,8 +3784,8 @@
    [
     "English",
     "anglais",
-    "How long have you been studying English?",
-    "Combien de temps avez-vous étudié l'anglais ?"
+    "I speak a little English.",
+    "Je parle un peu anglais."
    ],
    [
     "French",
@@ -4055,13 +4061,15 @@
    ],
    [
     "coin",
-    "pièce",
+    "pièce de monnaie (pas « coin »)",
     "He took a coin out of his pocket.",
     "Il sortit une pièce de sa poche."
    ],
    [
     "shop assistant",
-    "vendeur"
+    "vendeur",
+    "The shop assistant is very kind.",
+    "Le vendeur est très gentil."
    ],
    [
     "basket",
@@ -4193,8 +4201,8 @@
    [
     "lunch break",
     "pause déjeuner",
-    "I've got half an hour lunch break.",
-    "J'ai une demi-heure de pause déjeuner."
+    "My lunch break is at one o'clock.",
+    "Ma pause déjeuner est à une heure."
    ],
    [
     "apply",
@@ -4272,8 +4280,8 @@
    [
     "film",
     "film",
-    "I wish I had seen the film.",
-    "J'aurais aimé voir le film."
+    "Let's watch a film tonight.",
+    "Regardons un film ce soir."
    ],
    [
     "song",
@@ -4302,8 +4310,8 @@
    [
     "drums",
     "batterie",
-    "How long have you been playing the drums?",
-    "Depuis combien de temps joues-tu de la batterie ?"
+    "My brother plays the drums.",
+    "Mon frère joue de la batterie."
    ],
    [
     "photo",
@@ -4386,9 +4394,9 @@
   "mots": [
    [
     "journey",
-    "trajet",
-    "The new motorway shortens my journey time by almost an hour.",
-    "La nouvelle autoroute réduit de presqu'une heure mon temps de trajet."
+    "trajet (pas « journée »)",
+    "The journey takes two hours.",
+    "Le trajet dure deux heures."
    ],
    [
     "arrive",
@@ -4440,7 +4448,9 @@
    ],
    [
     "single ticket",
-    "aller simple"
+    "aller simple",
+    "A single ticket to London, please.",
+    "Un aller simple pour Londres, s'il vous plaît."
    ],
    [
     "seat",
@@ -4679,13 +4689,15 @@
    ],
    [
     "move house",
-    "déménager"
+    "déménager",
+    "We move house next month.",
+    "Nous déménageons le mois prochain."
    ],
    [
     "landlord",
     "propriétaire",
-    "It became so that I had to hide from the landlord.",
-    "Les choses en sont venues au point que je dus me cacher du propriétaire."
+    "My landlord lives upstairs.",
+    "Mon propriétaire habite à l'étage."
    ],
    [
     "furniture",
@@ -4811,8 +4823,8 @@
    [
     "advice",
     "conseil",
-    "If only I had taken your advice.",
-    "Si seulement j'avais pris votre conseil."
+    "Thanks for your advice.",
+    "Merci pour ton conseil."
    ],
    [
     "opinion",
@@ -4913,7 +4925,7 @@
    ],
    [
     "rude",
-    "impoli",
+    "impoli (pas « rude »)",
     "I don't want to be rude.",
     "Je ne veux pas être impoli."
    ],
@@ -4962,8 +4974,8 @@
    [
     "selfish",
     "égoïste",
-    "Perhaps you are right, I have been selfish.",
-    "Peut-être que tu as raison, j'ai été égoïste."
+    "Don't be selfish. Share it!",
+    "Ne sois pas égoïste. Partage !"
    ],
    [
     "confident",
@@ -5053,8 +5065,8 @@
    [
     "already",
     "déjà",
-    "You may have read this book already.",
-    "Tu as peut-être déjà lu ce livre."
+    "I already know this word.",
+    "Je connais déjà ce mot."
    ],
    [
     "yet",
@@ -5149,8 +5161,8 @@
    [
     "since",
     "depuis",
-    "I have never heard from him since.",
-    "Je n'ai jamais entendu parler de lui depuis."
+    "I have known him since 2015.",
+    "Je le connais depuis 2015."
    ],
    [
     "while",
@@ -5263,7 +5275,7 @@
    ],
    [
     "cave",
-    "grotte",
+    "grotte (pas « cave »)",
     "The cave is easy to get to.",
     "La grotte est facile d'accès."
    ],
@@ -5312,8 +5324,8 @@
    [
     "wave",
     "vague",
-    "A big wave swept the man off the boat.",
-    "Une grosse vague a éjecté l'homme du bateau."
+    "A big wave hit the boat.",
+    "Une grosse vague a frappé le bateau."
    ],
    [
     "sunset",
@@ -5336,8 +5348,8 @@
    [
     "star",
     "étoile",
-    "I have seen a shooting star once.",
-    "Il m’est arrivé de voir une étoile filante."
+    "Look at that star in the sky!",
+    "Regarde cette étoile dans le ciel !"
    ],
    [
     "planet",
@@ -5385,8 +5397,8 @@
    [
     "pig",
     "cochon",
-    "I've been told that I'm a pig.",
-    "On m'a dit que j'étais un cochon."
+    "Pigs live on farms.",
+    "Les cochons vivent dans les fermes."
    ],
    [
     "sheep",
@@ -5481,14 +5493,14 @@
    [
     "whale",
     "baleine",
-    "I have once seen a live whale.",
-    "J'ai une fois vu une baleine vivante."
+    "We saw a whale near the boat.",
+    "Nous avons vu une baleine près du bateau."
    ],
    [
     "shark",
     "requin",
-    "God has been very kind to the shark.",
-    "Dieu a été très bon envers le requin."
+    "Sharks live in the sea.",
+    "Les requins vivent dans la mer."
    ],
    [
     "dolphin",
@@ -5710,7 +5722,9 @@
    ],
    [
     "graphics",
-    "graphismes"
+    "graphismes",
+    "The graphics in this game are beautiful.",
+    "Les graphismes de ce jeu sont magnifiques."
    ],
    [
     "sound",
@@ -5720,7 +5734,9 @@
    ],
    [
     "multiplayer",
-    "multijoueur"
+    "multijoueur",
+    "Let's play in multiplayer mode.",
+    "Jouons en mode multijoueur."
    ],
    [
     "online",
@@ -5736,11 +5752,15 @@
    ],
    [
     "checkpoint",
-    "point de sauvegarde"
+    "point de sauvegarde",
+    "I saved the game at the checkpoint.",
+    "J'ai sauvegardé la partie au point de sauvegarde."
    ],
    [
     "lag",
-    "latence"
+    "latence",
+    "There's too much lag tonight.",
+    "Il y a trop de latence ce soir."
    ],
    [
     "bug",
@@ -5816,7 +5836,9 @@
    ],
    [
     "craft",
-    "fabriquer"
+    "fabriquer",
+    "You can craft a sword with iron.",
+    "Tu peux fabriquer une épée avec du fer."
    ],
    [
     "explore",
@@ -6140,7 +6162,7 @@
    ],
    [
     "pretend",
-    "faire semblant",
+    "faire semblant (pas « prétendre »)",
     "I used to pretend I was him.",
     "Avant, je faisais semblant d'être lui."
    ],
@@ -6170,7 +6192,7 @@
    ],
    [
     "realise",
-    "se rendre compte",
+    "se rendre compte (pas « réaliser »)",
     "When they realise, I will have already left.",
     "Quand ils s'en rendront compte, je serai déjà parti."
    ],
@@ -7789,7 +7811,7 @@
    ],
    [
     "support",
-    "soutenir",
+    "soutenir (pas « supporter »)",
     "He has a big family to support.",
     "Il a une grande famille, qu'il doit soutenir."
    ],
@@ -9336,7 +9358,7 @@
    ],
    [
     "exciting",
-    "passionnant",
+    "passionnant (pas « excitant »)",
     "He told us a very exciting adventure story.",
     "Il nous a conté une histoire d'aventure très passionnante."
    ],
@@ -9787,7 +9809,7 @@
   "mots": [
    [
     "actually",
-    "en fait",
+    "en fait (pas « actuellement »)",
     "I can't believe you actually did that.",
     "Je n'arrive pas à croire que tu l'aies vraiment fait."
    ],
@@ -13931,7 +13953,7 @@
    ],
    [
     "sympathetic",
-    "compatissant",
+    "compatissant (pas « sympathique »)",
     "I thought that you'd be more sympathetic.",
     "Je pensais que tu serais plus compatissante."
    ],
@@ -15446,7 +15468,7 @@
    ],
    [
     "comprehensive",
-    "complet, exhaustif",
+    "complet, exhaustif (pas « compréhensif »)",
     "Is it comprehensive?",
     "Est-ce exhaustif ?"
    ],
@@ -24388,7 +24410,7 @@
   "mots": [
    [
     "agenda",
-    "ordre du jour",
+    "ordre du jour (pas « agenda »)",
     "Those agenda items were discussed together.",
     "Ces points de l'ordre du jour ont été discutés ensemble."
    ],
@@ -26350,8 +26372,8 @@
    [
     "forty",
     "quarante",
-    "For forty years, Elias had kept the lighthouse on the island, long after automation had rendered his profession all but obsolete.",
-    "Pendant quarante ans, Elias avait gardé le phare de l'île, bien après que l'automatisation eut rendu son métier quasiment obsolète."
+    "My mother is forty.",
+    "Ma mère a quarante ans."
    ],
    [
     "fifty",
@@ -26368,14 +26390,14 @@
    [
     "seventy",
     "soixante-dix",
-    "I understood perhaps seventy per cent, which felt like a miracle.",
-    "J'ai compris peut-être soixante-dix pour cent, ce qui m'a semblé un miracle."
+    "My grandfather is seventy.",
+    "Mon grand-père a soixante-dix ans."
    ],
    [
     "nineteen",
     "dix-neuf",
-    "When Inès was nineteen, she did a summer internship in a restaurant in London.",
-    "À dix-neuf ans, Inès a fait un stage d'été dans un restaurant à Londres."
+    "My sister is nineteen.",
+    "Ma sœur a dix-neuf ans."
    ],
    [
     "pizza",
@@ -26411,8 +26433,8 @@
    [
     "well",
     "bien",
-    "At first, we didn't get on very well, because he used to play the guitar until two in the morning.",
-    "Au début, on ne s'entendait pas très bien, parce qu'il jouait de la guitare jusqu'à deux heures du matin."
+    "I don't feel well today.",
+    "Je ne me sens pas bien aujourd'hui."
    ],
    [
     "second",
@@ -26435,8 +26457,8 @@
    [
     "stay",
     "rester, séjourner",
-    "We decided to stay in the car, because walking in the snow would have been too dangerous.",
-    "On a décidé de rester dans la voiture, parce que marcher dans la neige aurait été trop dangereux."
+    "We stayed in the car.",
+    "Nous sommes restés dans la voiture."
    ],
    [
     "world",
@@ -26459,8 +26481,8 @@
    [
     "away",
     "au loin, parti",
-    "While I was away, my brother left the cake in the oven for too long.",
-    "Pendant que j'étais parti, mon frère a laissé le gâteau trop longtemps dans le four."
+    "My dad is away this week.",
+    "Mon père est parti cette semaine."
    ],
    [
     "hurt",
@@ -26471,8 +26493,8 @@
    [
     "sign",
     "le panneau, signer",
-    "All her friends were there with balloons and a big sign: \"Happy birthday, Chloe!\"",
-    "Tous ses amis étaient là, avec des ballons et une grande pancarte : « Joyeux anniversaire, Chloé ! »"
+    "Look at that big sign!",
+    "Regarde ce grand panneau !"
    ],
    [
     "power",
@@ -26483,8 +26505,8 @@
    [
     "connection",
     "la connexion",
-    "In the semi-final, our best player lost his connection.",
-    "En demi-finale, notre meilleur joueur a perdu sa connexion."
+    "My internet connection is slow.",
+    "Ma connexion Internet est lente."
    ],
    [
     "centre",
@@ -26501,8 +26523,8 @@
    [
     "real",
     "vrai, réel",
-    "It was really hard, but we didn't give up.",
-    "C'était vraiment dur, mais on n'a pas abandonné."
+    "Is this a real diamond?",
+    "C'est un vrai diamant ?"
    ],
    [
     "person",
@@ -26513,14 +26535,14 @@
    [
     "thing",
     "la chose",
-    "Asked if he regretted it, he simply answered: \"Some things matter more than a salary.\"",
-    "Quand on lui a demandé s'il le regrettait, il a simplement répondu : « Certaines choses comptent plus qu'un salaire. »"
+    "I have many things to do.",
+    "J'ai beaucoup de choses à faire."
    ],
    [
     "life",
     "la vie",
-    "Scrolling through social media, one could easily be forgiven for thinking that everyone else leads a flawless life.",
-    "En faisant défiler les réseaux sociaux, on pourrait facilement croire que tout le monde mène une vie parfaite."
+    "I love my life here.",
+    "J'aime ma vie ici."
    ],
    [
     "meet",
@@ -26531,8 +26553,8 @@
    [
     "question",
     "la question",
-    "However, the first question completely threw her: \"Tell us about a time you failed.\"",
-    "Pourtant, la première question l'a complètement déstabilisée : « Parlez-nous d'une fois où vous avez échoué. »"
+    "Can I ask a question?",
+    "Je peux poser une question ?"
    ]
   ]
  },
@@ -26806,7 +26828,7 @@
    ],
    [
     "eventually",
-    "finalement",
+    "finalement (pas « éventuellement »)",
     "Our new flight was delayed twice, but it eventually took off.",
     "Notre nouveau vol a été retardé deux fois, mais il a fini par décoller."
    ],
@@ -26981,7 +27003,7 @@
   "mots": [
    [
     "large",
-    "grand, important",
+    "grand, important (pas « large »)",
     "A large retailer decided to let software screen the thousands of applications it received every month.",
     "Un grand distributeur a décidé de confier à un logiciel le tri des milliers de candidatures reçues chaque mois."
    ],
@@ -27208,5 +27230,879 @@
     "Les montants étaient importants, les consultations apparemment inexistantes, et les médecins prescrivaient tous le médicament phare de l'entreprise."
    ]
   ]
+ },
+ {
+  "pack": "Bonjour et merci",
+  "icone": "👋",
+  "mots": [
+   [
+    "good morning",
+    "bonjour (le matin)",
+    "Good morning, Mr Smith.",
+    "Bonjour, monsieur Smith."
+   ],
+   [
+    "good evening",
+    "bonsoir",
+    "Good evening, everybody.",
+    "Bonsoir à tous."
+   ],
+   [
+    "good night",
+    "bonne nuit",
+    "Good night, sleep well.",
+    "Bonne nuit, dors bien."
+   ],
+   [
+    "thanks",
+    "merci",
+    "Thanks a lot!",
+    "Merci beaucoup !"
+   ],
+   [
+    "you're welcome",
+    "de rien",
+    "\"Thanks!\" \"You're welcome.\"",
+    "« Merci ! » « De rien. »"
+   ],
+   [
+    "excuse me",
+    "excusez-moi",
+    "Excuse me, where is the station?",
+    "Excusez-moi, où est la gare ?"
+   ],
+   [
+    "welcome",
+    "bienvenue",
+    "Welcome to our house!",
+    "Bienvenue chez nous !"
+   ],
+   [
+    "see you",
+    "à plus tard",
+    "See you on Monday!",
+    "À lundi !"
+   ],
+   [
+    "nice to meet you",
+    "enchanté",
+    "Hi, I'm Tom. Nice to meet you.",
+    "Salut, je suis Tom. Enchanté."
+   ],
+   [
+    "no problem",
+    "pas de problème",
+    "No problem, I can help.",
+    "Pas de problème, je peux aider."
+   ],
+   [
+    "bye",
+    "salut (au revoir)",
+    "Bye, Mum!",
+    "Salut, maman !"
+   ],
+   [
+    "hi",
+    "salut",
+    "Hi, Sarah!",
+    "Salut, Sarah !"
+   ],
+   [
+    "pardon",
+    "pardon ?",
+    "Pardon? Can you repeat?",
+    "Pardon ? Tu peux répéter ?"
+   ],
+   [
+    "cheers",
+    "santé ; merci",
+    "Cheers, everybody!",
+    "Santé, tout le monde !"
+   ]
+  ],
+  "niveau": "A1"
+ },
+ {
+  "pack": "Fruits et légumes",
+  "icone": "🥕",
+  "mots": [
+   [
+    "strawberry",
+    "la fraise",
+    "These strawberries are sweet.",
+    "Ces fraises sont sucrées."
+   ],
+   [
+    "grapes",
+    "le raisin",
+    "I love green grapes.",
+    "J'adore le raisin vert."
+   ],
+   [
+    "pear",
+    "la poire",
+    "This pear is very soft.",
+    "Cette poire est très tendre."
+   ],
+   [
+    "cherry",
+    "la cerise",
+    "Cherries are red.",
+    "Les cerises sont rouges."
+   ],
+   [
+    "peach",
+    "la pêche (fruit)",
+    "I like peaches in summer.",
+    "J'aime les pêches en été."
+   ],
+   [
+    "pineapple",
+    "l'ananas",
+    "Pineapple on pizza? No!",
+    "De l'ananas sur une pizza ? Non !"
+   ],
+   [
+    "watermelon",
+    "la pastèque",
+    "Watermelon is great when it's hot.",
+    "La pastèque, c'est génial quand il fait chaud."
+   ],
+   [
+    "carrot",
+    "la carotte",
+    "Rabbits eat carrots.",
+    "Les lapins mangent des carottes."
+   ],
+   [
+    "cucumber",
+    "le concombre",
+    "There's cucumber in the salad.",
+    "Il y a du concombre dans la salade."
+   ],
+   [
+    "mushroom",
+    "le champignon",
+    "I don't like mushrooms.",
+    "Je n'aime pas les champignons."
+   ],
+   [
+    "beans",
+    "les haricots",
+    "Beans on toast is very British.",
+    "Les haricots sur du pain grillé, c'est très britannique."
+   ],
+   [
+    "peas",
+    "les petits pois",
+    "My son hates peas.",
+    "Mon fils déteste les petits pois."
+   ],
+   [
+    "corn",
+    "le maïs",
+    "We eat corn at the barbecue.",
+    "On mange du maïs au barbecue."
+   ]
+  ],
+  "niveau": "A1"
+ },
+ {
+  "pack": "Les métiers",
+  "icone": "👩‍🍳",
+  "mots": [
+   [
+    "waiter",
+    "le serveur",
+    "The waiter brings the menu.",
+    "Le serveur apporte la carte."
+   ],
+   [
+    "police officer",
+    "le policier",
+    "Ask the police officer.",
+    "Demande au policier."
+   ],
+   [
+    "firefighter",
+    "le pompier",
+    "Firefighters are very brave.",
+    "Les pompiers sont très courageux."
+   ],
+   [
+    "farmer",
+    "l'agriculteur",
+    "The farmer has many cows.",
+    "L'agriculteur a beaucoup de vaches."
+   ],
+   [
+    "singer",
+    "le chanteur, la chanteuse",
+    "She is my favourite singer.",
+    "C'est ma chanteuse préférée."
+   ],
+   [
+    "actress",
+    "l'actrice",
+    "The actress is from London.",
+    "L'actrice vient de Londres."
+   ],
+   [
+    "mechanic",
+    "le mécanicien",
+    "The mechanic fixes my car.",
+    "Le mécanicien répare ma voiture."
+   ],
+   [
+    "baker",
+    "le boulanger",
+    "The baker makes fresh bread.",
+    "Le boulanger fait du pain frais."
+   ],
+   [
+    "vet",
+    "le vétérinaire",
+    "We take the dog to the vet.",
+    "Nous emmenons le chien chez le vétérinaire."
+   ],
+   [
+    "hairdresser",
+    "le coiffeur",
+    "I'm going to the hairdresser.",
+    "Je vais chez le coiffeur."
+   ]
+  ],
+  "niveau": "A1"
+ },
+ {
+  "pack": "Où ? Les prépositions",
+  "icone": "📍",
+  "mots": [
+   [
+    "in",
+    "dans",
+    "The keys are in my bag.",
+    "Les clés sont dans mon sac."
+   ],
+   [
+    "on",
+    "sur",
+    "The book is on the table.",
+    "Le livre est sur la table."
+   ],
+   [
+    "under",
+    "sous",
+    "The cat is under the bed.",
+    "Le chat est sous le lit."
+   ],
+   [
+    "behind",
+    "derrière",
+    "The garden is behind the house.",
+    "Le jardin est derrière la maison."
+   ],
+   [
+    "in front of",
+    "devant",
+    "I'm in front of the cinema.",
+    "Je suis devant le cinéma."
+   ],
+   [
+    "next to",
+    "à côté de",
+    "Sit next to me.",
+    "Assieds-toi à côté de moi."
+   ],
+   [
+    "between",
+    "entre",
+    "The bank is between two shops.",
+    "La banque est entre deux magasins."
+   ],
+   [
+    "opposite",
+    "en face de",
+    "The café is opposite the station.",
+    "Le café est en face de la gare."
+   ],
+   [
+    "inside",
+    "à l'intérieur",
+    "Come inside, it's cold.",
+    "Entre, il fait froid."
+   ],
+   [
+    "outside",
+    "dehors",
+    "The children play outside.",
+    "Les enfants jouent dehors."
+   ],
+   [
+    "above",
+    "au-dessus de",
+    "There's a lamp above the table.",
+    "Il y a une lampe au-dessus de la table."
+   ],
+   [
+    "below",
+    "en dessous de",
+    "Write your name below.",
+    "Écris ton nom en dessous."
+   ],
+   [
+    "up",
+    "en haut, vers le haut",
+    "Look up! A plane!",
+    "Regarde en haut ! Un avion !"
+   ],
+   [
+    "down",
+    "en bas, vers le bas",
+    "Go down the stairs.",
+    "Descends l'escalier."
+   ],
+   [
+    "straight on",
+    "tout droit",
+    "Go straight on.",
+    "Va tout droit."
+   ],
+   [
+    "around",
+    "autour de",
+    "We walk around the lake.",
+    "Nous marchons autour du lac."
+   ],
+   [
+    "across",
+    "de l'autre côté de",
+    "The shop is across the road.",
+    "Le magasin est de l'autre côté de la rue."
+   ],
+   [
+    "into",
+    "dans (en entrant)",
+    "She goes into the room.",
+    "Elle entre dans la pièce."
+   ],
+   [
+    "out of",
+    "hors de",
+    "Get out of my room!",
+    "Sors de ma chambre !"
+   ]
+  ],
+  "niveau": "A1"
+ },
+ {
+  "pack": "Faux amis",
+  "icone": "🪤",
+  "mots": [
+   [
+    "currently",
+    "actuellement",
+    "I'm currently in London.",
+    "Je suis actuellement à Londres."
+   ],
+   [
+    "bookshop",
+    "la librairie",
+    "I buy books at the bookshop.",
+    "J'achète des livres à la librairie."
+   ],
+   [
+    "possibly",
+    "peut-être, éventuellement",
+    "I can possibly come tomorrow.",
+    "Je peux éventuellement venir demain."
+   ],
+   [
+    "sensible",
+    "raisonnable (pas « sensible »)",
+    "That's a sensible idea.",
+    "C'est une idée raisonnable."
+   ],
+   [
+    "attend",
+    "assister à (pas « attendre »)",
+    "I attend all the meetings.",
+    "J'assiste à toutes les réunions."
+   ],
+   [
+    "chips",
+    "les frites (GB) (pas « chips »)",
+    "Fish and chips, please.",
+    "Poisson-frites, s'il vous plaît."
+   ],
+   [
+    "crisps",
+    "les chips (GB)",
+    "A packet of crisps, please.",
+    "Un paquet de chips, s'il vous plaît."
+   ],
+   [
+    "cellar",
+    "la cave",
+    "We keep the wine in the cellar.",
+    "Nous gardons le vin à la cave."
+   ],
+   [
+    "raisin",
+    "le raisin sec (pas « raisin »)",
+    "There are raisins in this cake.",
+    "Il y a des raisins secs dans ce gâteau."
+   ],
+   [
+    "assist",
+    "aider (pas « assister à »)",
+    "Can I assist you?",
+    "Puis-je vous aider ?"
+   ],
+   [
+    "resume",
+    "reprendre (pas « résumer »)",
+    "The class resumes at two.",
+    "Le cours reprend à deux heures."
+   ],
+   [
+    "deception",
+    "la tromperie (pas « déception »)",
+    "The film is about lies and deception.",
+    "Le film parle de mensonges et de tromperie."
+   ],
+   [
+    "disappointment",
+    "la déception",
+    "What a disappointment!",
+    "Quelle déception !"
+   ]
+  ],
+  "niveau": "A2"
+ },
+ {
+  "pack": "Jeux vidéo 3",
+  "icone": "🎮",
+  "mots": [
+   [
+    "joystick",
+    "le joystick",
+    "Move the joystick to the left.",
+    "Pousse le joystick vers la gauche."
+   ],
+   [
+    "lives",
+    "les vies",
+    "You have three lives.",
+    "Tu as trois vies."
+   ],
+   [
+    "armour",
+    "l'armure",
+    "This armour is very strong.",
+    "Cette armure est très solide."
+   ],
+   [
+    "trap",
+    "le piège",
+    "Be careful, it's a trap!",
+    "Attention, c'est un piège !"
+   ],
+   [
+    "puzzle",
+    "l'énigme, le casse-tête",
+    "This puzzle is really hard.",
+    "Cette énigme est vraiment dure."
+   ],
+   [
+    "unlock",
+    "débloquer",
+    "Finish the level to unlock it.",
+    "Finis le niveau pour le débloquer."
+   ],
+   [
+    "tutorial",
+    "le tutoriel",
+    "Skip the tutorial.",
+    "Passe le tutoriel."
+   ],
+   [
+    "loot",
+    "le butin ; ramasser le butin",
+    "The boss drops good loot.",
+    "Le boss lâche un bon butin."
+   ],
+   [
+    "teammate",
+    "le coéquipier",
+    "My teammate is very good.",
+    "Mon coéquipier est très fort."
+   ],
+   [
+    "ranked",
+    "classé (partie classée)",
+    "Let's play a ranked match.",
+    "Jouons une partie classée."
+   ],
+   [
+    "glitch",
+    "le bug (graphique)",
+    "There's a funny glitch here.",
+    "Il y a un bug marrant ici."
+   ]
+  ],
+  "niveau": "A2"
+ },
+ {
+  "pack": "Au restaurant",
+  "icone": "🍽️",
+  "mots": [
+   [
+    "menu",
+    "la carte, le menu",
+    "Can I see the menu?",
+    "Je peux voir la carte ?"
+   ],
+   [
+    "starter",
+    "l'entrée",
+    "I'll have soup as a starter.",
+    "Je prends une soupe en entrée."
+   ],
+   [
+    "main course",
+    "le plat principal",
+    "The main course is fish.",
+    "Le plat principal est du poisson."
+   ],
+   [
+    "table for two",
+    "une table pour deux",
+    "A table for two, please.",
+    "Une table pour deux, s'il vous plaît."
+   ],
+   [
+    "tasty",
+    "savoureux, bon",
+    "The soup is very tasty.",
+    "La soupe est très bonne."
+   ],
+   [
+    "still water",
+    "l'eau plate",
+    "Still water, please.",
+    "De l'eau plate, s'il vous plaît."
+   ],
+   [
+    "sparkling water",
+    "l'eau gazeuse",
+    "A bottle of sparkling water.",
+    "Une bouteille d'eau gazeuse."
+   ],
+   [
+    "takeaway",
+    "la vente à emporter",
+    "Let's get a takeaway tonight.",
+    "Prenons à emporter ce soir."
+   ],
+   [
+    "well done",
+    "bien cuit ; bravo",
+    "I like my steak well done.",
+    "J'aime mon steak bien cuit."
+   ],
+   [
+    "napkin",
+    "la serviette (de table)",
+    "Can I have a napkin?",
+    "Je peux avoir une serviette ?"
+   ]
+  ],
+  "niveau": "A2"
+ },
+ {
+  "pack": "Phrases utiles",
+  "icone": "💬",
+  "mots": [
+   [
+    "I don't mind",
+    "ça m'est égal",
+    "Tea or coffee? I don't mind.",
+    "Thé ou café ? Ça m'est égal."
+   ],
+   [
+    "what's up?",
+    "quoi de neuf ?",
+    "Hey, what's up?",
+    "Salut, quoi de neuf ?"
+   ],
+   [
+    "I'm not sure",
+    "je ne suis pas sûr",
+    "I'm not sure. Maybe tomorrow.",
+    "Je ne suis pas sûr. Peut-être demain."
+   ],
+   [
+    "I agree",
+    "je suis d'accord",
+    "Yes, I agree.",
+    "Oui, je suis d'accord."
+   ],
+   [
+    "good luck",
+    "bonne chance",
+    "Good luck with your exam!",
+    "Bonne chance pour ton examen !"
+   ],
+   [
+    "well done!",
+    "bravo !",
+    "You won? Well done!",
+    "Tu as gagné ? Bravo !"
+   ],
+   [
+    "how much is it?",
+    "combien ça coûte ?",
+    "I like this bag. How much is it?",
+    "J'aime ce sac. Combien ça coûte ?"
+   ],
+   [
+    "can I have…?",
+    "est-ce que je peux avoir… ?",
+    "Can I have a coffee, please?",
+    "Je peux avoir un café, s'il vous plaît ?"
+   ],
+   [
+    "I'd like…",
+    "je voudrais…",
+    "I'd like a ticket to Leeds.",
+    "Je voudrais un billet pour Leeds."
+   ],
+   [
+    "let's…",
+    "allons… (proposition)",
+    "Let's go to the cinema.",
+    "Allons au cinéma."
+   ],
+   [
+    "how about…?",
+    "et si on… ?",
+    "How about a pizza tonight?",
+    "Et si on prenait une pizza ce soir ?"
+   ],
+   [
+    "what does it mean?",
+    "qu'est-ce que ça veut dire ?",
+    "\"Awesome\"? What does it mean?",
+    "« Awesome » ? Qu'est-ce que ça veut dire ?"
+   ],
+   [
+    "could you speak slowly?",
+    "pourriez-vous parler lentement ?",
+    "Sorry, could you speak slowly?",
+    "Pardon, pourriez-vous parler lentement ?"
+   ],
+   [
+    "I don't understand",
+    "je ne comprends pas",
+    "Sorry, I don't understand.",
+    "Désolé, je ne comprends pas."
+   ],
+   [
+    "take care",
+    "prends soin de toi",
+    "Bye, take care!",
+    "Au revoir, prends soin de toi !"
+   ],
+   [
+    "get well soon",
+    "bon rétablissement",
+    "Get well soon, Grandma!",
+    "Bon rétablissement, mamie !"
+   ],
+   [
+    "happy birthday",
+    "joyeux anniversaire",
+    "Happy birthday, Chloe!",
+    "Joyeux anniversaire, Chloé !"
+   ],
+   [
+    "bless you",
+    "à tes souhaits",
+    "\"Atchoo!\" \"Bless you!\"",
+    "« Atchoum ! » « À tes souhaits ! »"
+   ],
+   [
+    "watch out!",
+    "attention !",
+    "Watch out! A car!",
+    "Attention ! Une voiture !"
+   ]
+  ],
+  "niveau": "A2"
+ },
+ {
+  "pack": "Encore des mots A1",
+  "icone": "🧺",
+  "mots": [
+   [
+    "swimming",
+    "la natation",
+    "Swimming is good for you.",
+    "La natation, c'est bon pour toi."
+   ],
+   [
+    "ball",
+    "le ballon, la balle",
+    "Throw me the ball!",
+    "Lance-moi le ballon !"
+   ],
+   [
+    "truck",
+    "le camion (US)",
+    "The truck is very noisy.",
+    "Le camion est très bruyant."
+   ],
+   [
+    "build",
+    "construire",
+    "They build a new school.",
+    "Ils construisent une nouvelle école."
+   ]
+  ],
+  "niveau": "A1"
+ },
+ {
+  "pack": "Encore des mots A2",
+  "icone": "🧺",
+  "mots": [
+   [
+    "ending",
+    "la fin",
+    "I hate the ending!",
+    "Je déteste la fin !"
+   ],
+   [
+    "villain",
+    "le méchant",
+    "The villain is scary.",
+    "Le méchant fait peur."
+   ],
+   [
+    "hero",
+    "le héros",
+    "The hero saves the city.",
+    "Le héros sauve la ville."
+   ],
+   [
+    "cartoon",
+    "le dessin animé",
+    "My kids watch cartoons.",
+    "Mes enfants regardent des dessins animés."
+   ],
+   [
+    "main character",
+    "le personnage principal",
+    "The main character is a doctor.",
+    "Le personnage principal est médecin."
+   ],
+   [
+    "twist",
+    "le rebondissement",
+    "What a twist!",
+    "Quel rebondissement !"
+   ],
+   [
+    "single room",
+    "la chambre simple",
+    "A single room for one night.",
+    "Une chambre simple pour une nuit."
+   ],
+   [
+    "double room",
+    "la chambre double",
+    "We'd like a double room.",
+    "Nous voudrions une chambre double."
+   ],
+   [
+    "key card",
+    "la carte magnétique",
+    "My key card doesn't work.",
+    "Ma carte magnétique ne marche pas."
+   ],
+   [
+    "elevator",
+    "l'ascenseur (US)",
+    "The elevator is broken.",
+    "L'ascenseur est en panne."
+   ],
+   [
+    "breakfast included",
+    "petit déjeuner compris",
+    "Is breakfast included?",
+    "Le petit déjeuner est-il compris ?"
+   ],
+   [
+    "wifi password",
+    "le mot de passe du wifi",
+    "What's the wifi password?",
+    "Quel est le mot de passe du wifi ?"
+   ],
+   [
+    "block",
+    "bloquer",
+    "I blocked this person.",
+    "J'ai bloqué cette personne."
+   ],
+   [
+    "selfie",
+    "le selfie",
+    "Let's take a selfie!",
+    "Prenons un selfie !"
+   ],
+   [
+    "chat",
+    "discuter ; la discussion",
+    "We chat every evening.",
+    "Nous discutons tous les soirs."
+   ],
+   [
+    "messy",
+    "en désordre",
+    "Your room is messy.",
+    "Ta chambre est en désordre."
+   ],
+   [
+    "every day",
+    "tous les jours",
+    "I practise English every day.",
+    "Je pratique l'anglais tous les jours."
+   ],
+   [
+    "every week",
+    "toutes les semaines",
+    "We call Grandma every week.",
+    "Nous appelons mamie toutes les semaines."
+   ],
+   [
+    "hardly ever",
+    "presque jamais",
+    "I hardly ever watch TV.",
+    "Je ne regarde presque jamais la télé."
+   ],
+   [
+    "from time to time",
+    "de temps en temps",
+    "I play chess from time to time.",
+    "Je joue aux échecs de temps en temps."
+   ],
+   [
+    "at the weekend",
+    "le week-end",
+    "What do you do at the weekend?",
+    "Qu'est-ce que tu fais le week-end ?"
+   ]
+  ],
+  "niveau": "A2"
  }
 ]
