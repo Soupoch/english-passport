@@ -6458,7 +6458,9 @@
   "mots": [
    [
     "career path",
-    "parcours professionnel"
+    "parcours professionnel",
+    "She chose a career path in medicine.",
+    "Elle a choisi un parcours professionnel dans la médecine."
    ],
    [
     "department",
@@ -6486,7 +6488,9 @@
    ],
    [
     "qualification",
-    "diplôme"
+    "diplôme",
+    "You need a qualification to do this job.",
+    "Il faut un diplôme pour faire ce travail."
    ],
    [
     "training",
@@ -6592,7 +6596,9 @@
    ],
    [
     "fire someone",
-    "licencier"
+    "licencier",
+    "It is never easy to fire someone.",
+    "Ce n'est jamais facile de licencier quelqu'un."
    ],
    [
     "workplace",
@@ -6602,7 +6608,9 @@
    ],
    [
     "achievement at work",
-    "réussite professionnelle"
+    "réussite professionnelle",
+    "This prize is my biggest achievement at work.",
+    "Ce prix est ma plus grande réussite professionnelle."
    ]
   ]
  },
@@ -6703,11 +6711,15 @@
    ],
    [
     "cheap price",
-    "prix bas"
+    "prix bas",
+    "I bought this coat at a cheap price.",
+    "J'ai acheté ce manteau à un prix bas."
    ],
    [
     "expensive taste",
-    "goûts de luxe"
+    "goûts de luxe",
+    "My brother has expensive taste in shoes.",
+    "Mon frère a des goûts de luxe en matière de chaussures."
    ],
    [
     "rent a flat",
@@ -6874,11 +6886,15 @@
    ],
    [
     "influencer",
-    "influenceur"
+    "influenceur",
+    "The influencer has two million followers.",
+    "L'influenceur a deux millions d'abonnés."
    ],
    [
     "subscriber",
-    "abonné"
+    "abonné",
+    "Every subscriber gets a free magazine.",
+    "Chaque abonné reçoit un magazine gratuit."
    ],
    [
     "video clip",
@@ -6985,7 +7001,9 @@
    ],
    [
     "screen time",
-    "temps d'écran"
+    "temps d'écran",
+    "My parents limit my screen time.",
+    "Mes parents limitent mon temps d'écran."
    ],
    [
     "wifi",
@@ -7803,11 +7821,15 @@
    ],
    [
     "forgive someone",
-    "pardonner à quelqu'un"
+    "pardonner à quelqu'un",
+    "It takes time to forgive someone.",
+    "Il faut du temps pour pardonner à quelqu'un."
    ],
    [
     "trust someone",
-    "faire confiance à quelqu'un"
+    "faire confiance à quelqu'un",
+    "How can you trust someone who lies?",
+    "Comment faire confiance à quelqu'un qui ment ?"
    ],
    [
     "support",
@@ -7829,7 +7851,9 @@
    ],
    [
     "miss someone",
-    "manquer à quelqu'un"
+    "manquer à quelqu'un",
+    "You only miss someone when they are far away.",
+    "Quelqu'un ne nous manque que quand il est loin."
    ],
    [
     "jealousy",
@@ -7900,7 +7924,9 @@
    ],
    [
     "grill",
-    "griller"
+    "griller",
+    "We are going to grill some fish tonight.",
+    "On va griller du poisson ce soir."
    ],
    [
     "mix",
@@ -8121,11 +8147,15 @@
    ],
    [
     "score a goal",
-    "marquer un but"
+    "marquer un but",
+    "She wants to score a goal today.",
+    "Elle veut marquer un but aujourd'hui."
    ],
    [
     "draw a match",
-    "faire match nul"
+    "faire match nul",
+    "They often draw a match against us.",
+    "Ils font souvent match nul contre nous."
    ],
    [
     "beat",
@@ -8231,7 +8261,9 @@
    ],
    [
     "team spirit",
-    "esprit d'équipe"
+    "esprit d'équipe",
+    "Our club has a great team spirit.",
+    "Notre club a un super esprit d'équipe."
    ]
   ]
  },
@@ -8260,7 +8292,9 @@
    ],
    [
     "calm person",
-    "personne calme"
+    "personne calme",
+    "My father is a very calm person.",
+    "Mon père est une personne très calme."
    ],
    [
     "caring",
@@ -8819,7 +8853,9 @@
    ],
    [
     "passport control",
-    "contrôle des passeports"
+    "contrôle des passeports",
+    "We waited an hour at passport control.",
+    "Nous avons attendu une heure au contrôle des passeports."
    ],
    [
     "visa",
@@ -8853,7 +8889,9 @@
    ],
    [
     "map out",
-    "planifier"
+    "planifier",
+    "Let's map out our trip before we leave.",
+    "Planifions notre voyage avant de partir."
    ],
    [
     "travel agency",
@@ -8875,7 +8913,9 @@
    ],
    [
     "local food",
-    "cuisine locale"
+    "cuisine locale",
+    "I always try the local food on holiday.",
+    "En vacances, je goûte toujours la cuisine locale."
    ],
    [
     "foreign",
@@ -8897,7 +8937,9 @@
    ],
    [
     "explore a city",
-    "explorer une ville"
+    "explorer une ville",
+    "The best way to explore a city is on foot.",
+    "La meilleure façon d'explorer une ville, c'est à pied."
    ],
    [
     "adventure",
@@ -8925,7 +8967,9 @@
    ],
    [
     "miss a flight",
-    "rater un vol"
+    "rater un vol",
+    "Leave early if you don't want to miss a flight.",
+    "Pars tôt si tu ne veux pas rater un vol."
    ]
   ]
  },
@@ -9442,7 +9486,9 @@
    ],
    [
     "local food shop",
-    "épicerie locale"
+    "épicerie locale",
+    "The local food shop sells fresh bread.",
+    "L'épicerie locale vend du pain frais."
    ]
   ]
  },
@@ -10122,7 +10168,9 @@
    ],
    [
     "try on clothes",
-    "essayer des vêtements"
+    "essayer des vêtements",
+    "You can try on clothes in that room.",
+    "Tu peux essayer des vêtements dans cette pièce."
    ],
    [
     "turn off",
@@ -10138,7 +10186,9 @@
    ],
    [
     "wake someone up",
-    "réveiller quelqu'un"
+    "réveiller quelqu'un",
+    "It's rude to wake someone up at night.",
+    "C'est impoli de réveiller quelqu'un la nuit."
    ],
    [
     "write down",
@@ -10239,7 +10289,9 @@
    ],
    [
     "let down",
-    "décevoir"
+    "décevoir",
+    "I promise I won't let down my friends.",
+    "Je promets de ne pas décevoir mes amis."
    ],
    [
     "look up",
@@ -10249,7 +10301,9 @@
    ],
    [
     "make up a story",
-    "inventer une histoire"
+    "inventer une histoire",
+    "Don't make up a story, tell me the truth.",
+    "N'invente pas une histoire, dis-moi la vérité."
    ],
    [
     "pass out",
@@ -10289,7 +10343,9 @@
    ],
    [
     "sort out",
-    "régler (un problème)"
+    "régler (un problème)",
+    "We need to sort out this problem quickly.",
+    "Nous devons régler ce problème rapidement."
    ],
    [
     "take care of",
@@ -10323,7 +10379,9 @@
    ],
    [
     "break down",
-    "tomber en panne"
+    "tomber en panne",
+    "Old cars often break down in winter.",
+    "Les vieilles voitures tombent souvent en panne en hiver."
    ],
    [
     "check in at",
@@ -10333,7 +10391,9 @@
    ],
    [
     "drop off",
-    "déposer (quelqu'un)"
+    "déposer (quelqu'un)",
+    "Can you drop off the kids at school?",
+    "Tu peux déposer les enfants à l'école ?"
    ],
    [
     "fall asleep",
@@ -10609,7 +10669,9 @@
    ],
    [
     "argue that",
-    "soutenir que"
+    "soutenir que",
+    "Some people argue that zoos should close.",
+    "Certains soutiennent que les zoos devraient fermer."
    ],
    [
     "arrange",
@@ -10655,7 +10717,9 @@
    ],
    [
     "challenge someone",
-    "défier quelqu'un"
+    "défier quelqu'un",
+    "She loves to challenge someone stronger than her.",
+    "Elle adore défier quelqu'un de plus fort qu'elle."
    ],
    [
     "claim",
@@ -10780,11 +10844,15 @@
    ],
    [
     "emphasise",
-    "souligner"
+    "souligner",
+    "I want to emphasise the importance of safety.",
+    "Je veux souligner l'importance de la sécurité."
    ],
    [
     "enable",
-    "permettre"
+    "permettre",
+    "These tools enable us to work faster.",
+    "Ces outils nous permettent de travailler plus vite."
    ],
    [
     "ensure",
@@ -10836,7 +10904,9 @@
    ],
    [
     "fade",
-    "s'estomper"
+    "s'estomper",
+    "The colours fade in the sun.",
+    "Les couleurs s'estompent au soleil."
    ],
    [
     "focus on",
@@ -11117,7 +11187,9 @@
    ],
    [
     "survive a crisis",
-    "survivre à une crise"
+    "survivre à une crise",
+    "Small shops find it hard to survive a crisis.",
+    "Les petits magasins ont du mal à survivre à une crise."
    ]
   ]
  },
@@ -11212,7 +11284,9 @@
    ],
    [
     "cancel a plan",
-    "annuler un projet"
+    "annuler un projet",
+    "I hate to cancel a plan at the last minute.",
+    "Je déteste annuler un projet à la dernière minute."
    ],
    [
     "compete",
@@ -11246,7 +11320,9 @@
    ],
    [
     "delay a decision",
-    "retarder une décision"
+    "retarder une décision",
+    "It is sometimes wise to delay a decision.",
+    "Il est parfois sage de retarder une décision."
    ],
    [
     "encounter",
@@ -11256,7 +11332,9 @@
    ],
    [
     "explore options",
-    "étudier les possibilités"
+    "étudier les possibilités",
+    "We met to explore options for the new office.",
+    "Nous nous sommes réunis pour étudier les possibilités pour le nouveau bureau."
    ],
    [
     "forbid",
@@ -11779,7 +11857,9 @@
    ],
    [
     "stress level",
-    "niveau de stress"
+    "niveau de stress",
+    "Walking can lower your stress level.",
+    "La marche peut faire baisser ton niveau de stress."
    ],
    [
     "structure",
@@ -12435,7 +12515,9 @@
   "mots": [
    [
     "company policy",
-    "politique de l'entreprise"
+    "politique de l'entreprise",
+    "Working from home is now company policy.",
+    "Le télétravail fait maintenant partie de la politique de l'entreprise."
    ],
    [
     "headquarters",
@@ -12535,15 +12617,21 @@
    ],
    [
     "appraisal",
-    "évaluation (du personnel)"
+    "évaluation (du personnel)",
+    "My boss was happy with my appraisal.",
+    "Mon chef était content de mon évaluation."
    ],
    [
     "workload",
-    "charge de travail"
+    "charge de travail",
+    "My workload has doubled since January.",
+    "Ma charge de travail a doublé depuis janvier."
    ],
    [
     "burnout",
-    "épuisement professionnel"
+    "épuisement professionnel",
+    "Too much stress can lead to burnout.",
+    "Trop de stress peut mener à l'épuisement professionnel."
    ],
    [
     "leadership",
@@ -12565,7 +12653,9 @@
    ],
    [
     "launch a product",
-    "lancer un produit"
+    "lancer un produit",
+    "It costs a lot of money to launch a product.",
+    "Lancer un produit coûte beaucoup d'argent."
    ],
    [
     "marketing",
@@ -12575,7 +12665,9 @@
    ],
    [
     "strategy meeting",
-    "réunion stratégique"
+    "réunion stratégique",
+    "The strategy meeting lasted all morning.",
+    "La réunion stratégique a duré toute la matinée."
    ],
    [
     "target",
@@ -12591,11 +12683,15 @@
    ],
    [
     "efficiency",
-    "efficacité"
+    "efficacité",
+    "The new machine improved our efficiency.",
+    "La nouvelle machine a amélioré notre efficacité."
    ],
    [
     "outsource",
-    "sous-traiter"
+    "sous-traiter",
+    "Many firms outsource their customer service.",
+    "Beaucoup d'entreprises sous-traitent leur service client."
    ]
   ]
  },
@@ -12624,7 +12720,9 @@
    ],
    [
     "lecturer",
-    "maître de conférences"
+    "maître de conférences",
+    "The lecturer answered all our questions.",
+    "Le maître de conférences a répondu à toutes nos questions."
    ],
    [
     "graduate",
@@ -12899,11 +12997,15 @@
    ],
    [
     "kidnap",
-    "kidnapper"
+    "kidnapper",
+    "In the film, two men kidnap a rich banker.",
+    "Dans le film, deux hommes kidnappent un riche banquier."
    ],
    [
     "smuggle",
-    "faire de la contrebande"
+    "faire de la contrebande",
+    "They tried to smuggle cigarettes across the border.",
+    "Ils ont essayé de passer des cigarettes en contrebande à la frontière."
    ],
    [
     "punish",
@@ -12919,7 +13021,9 @@
    ],
    [
     "fine someone",
-    "mettre une amende"
+    "mettre une amende",
+    "The police can fine someone for parking here.",
+    "La police peut mettre une amende à quelqu'un qui se gare ici."
    ],
    [
     "legal",
@@ -12984,7 +13088,9 @@
    ],
    [
     "candidate for",
-    "candidat à"
+    "candidat à",
+    "She is a candidate for the job of director.",
+    "Elle est candidate au poste de directrice."
    ],
    [
     "majority",
@@ -13078,7 +13184,9 @@
    ],
    [
     "public services",
-    "services publics"
+    "services publics",
+    "Our taxes pay for public services.",
+    "Nos impôts financent les services publics."
    ],
    [
     "corruption",
@@ -13094,15 +13202,21 @@
    ],
    [
     "crisis management",
-    "gestion de crise"
+    "gestion de crise",
+    "The mayor was praised for his crisis management.",
+    "Le maire a été félicité pour sa gestion de crise."
    ],
    [
     "debate a law",
-    "débattre d'une loi"
+    "débattre d'une loi",
+    "Parliament met to debate a law on housing.",
+    "Le parlement s'est réuni pour débattre d'une loi sur le logement."
    ],
    [
     "reform a system",
-    "réformer un système"
+    "réformer un système",
+    "It takes years to reform a system like this.",
+    "Il faut des années pour réformer un système comme celui-ci."
    ],
    [
     "international relations",
@@ -13143,7 +13257,9 @@
    ],
    [
     "post a photo",
-    "publier une photo"
+    "publier une photo",
+    "Ask your friends before you post a photo of them.",
+    "Demande à tes amis avant de publier une photo d'eux."
    ],
    [
     "comment",
@@ -13153,11 +13269,15 @@
    ],
    [
     "like a post",
-    "aimer une publication"
+    "aimer une publication",
+    "You can like a post without leaving a comment.",
+    "On peut aimer une publication sans laisser de commentaire."
    ],
    [
     "share content",
-    "partager du contenu"
+    "partager du contenu",
+    "Teachers use this site to share content.",
+    "Les professeurs utilisent ce site pour partager du contenu."
    ],
    [
     "follower",
@@ -13173,11 +13293,15 @@
    ],
    [
     "trending",
-    "tendance (en ligne)"
+    "tendance (en ligne)",
+    "Her new song is trending this week.",
+    "Sa nouvelle chanson est en tendance cette semaine."
    ],
    [
     "hashtag",
-    "hashtag"
+    "hashtag",
+    "Add a hashtag so people can find your picture.",
+    "Ajoute un hashtag pour qu'on puisse trouver ta photo."
    ],
    [
     "profile",
@@ -13193,11 +13317,15 @@
    ],
    [
     "password manager",
-    "gestionnaire de mots de passe"
+    "gestionnaire de mots de passe",
+    "A password manager keeps all my passwords safe.",
+    "Un gestionnaire de mots de passe protège tous mes mots de passe."
    ],
    [
     "cyberbullying",
-    "cyberharcèlement"
+    "cyberharcèlement",
+    "The school has a campaign against cyberbullying.",
+    "L'école mène une campagne contre le cyberharcèlement."
    ],
    [
     "troll",
@@ -13261,7 +13389,9 @@
    ],
    [
     "emoji",
-    "émoji"
+    "émoji",
+    "He ends every message with an emoji.",
+    "Il termine chaque message par un émoji."
    ],
    [
     "chat room",
@@ -13271,23 +13401,33 @@
    ],
    [
     "video call",
-    "appel vidéo"
+    "appel vidéo",
+    "I have a video call with my family on Sundays.",
+    "Je fais un appel vidéo avec ma famille le dimanche."
    ],
    [
     "content creator",
-    "créateur de contenu"
+    "créateur de contenu",
+    "She left her job to become a content creator.",
+    "Elle a quitté son travail pour devenir créatrice de contenu."
    ],
    [
     "online shopping",
-    "achats en ligne"
+    "achats en ligne",
+    "Online shopping saves me a lot of time.",
+    "Les achats en ligne me font gagner beaucoup de temps."
    ],
    [
     "digital footprint",
-    "empreinte numérique"
+    "empreinte numérique",
+    "Everything you post adds to your digital footprint.",
+    "Tout ce que tu publies s'ajoute à ton empreinte numérique."
    ],
    [
     "offline mode",
-    "mode hors ligne"
+    "mode hors ligne",
+    "You can listen to music in offline mode.",
+    "On peut écouter de la musique en mode hors ligne."
    ]
   ]
  },
@@ -13316,11 +13456,15 @@
    ],
    [
     "emissions",
-    "émissions"
+    "émissions",
+    "Electric buses produce fewer emissions.",
+    "Les bus électriques produisent moins d'émissions."
    ],
    [
     "carbon footprint",
-    "empreinte carbone"
+    "empreinte carbone",
+    "Taking the train reduces your carbon footprint.",
+    "Prendre le train réduit ton empreinte carbone."
    ],
    [
     "climate change",
@@ -13372,7 +13516,9 @@
    ],
    [
     "contaminate",
-    "contaminer"
+    "contaminer",
+    "Chemicals can contaminate the river.",
+    "Des produits chimiques peuvent contaminer la rivière."
    ],
    [
     "toxic",
@@ -13382,7 +13528,9 @@
    ],
    [
     "waste management",
-    "gestion des déchets"
+    "gestion des déchets",
+    "The city spends millions on waste management.",
+    "La ville dépense des millions pour la gestion des déchets."
    ],
    [
     "landfill",
@@ -13404,11 +13552,15 @@
    ],
    [
     "pesticide",
-    "pesticide"
+    "pesticide",
+    "This farmer never uses any pesticide.",
+    "Cet agriculteur n'utilise jamais de pesticide."
    ],
    [
     "drought-resistant",
-    "résistant à la sécheresse"
+    "résistant à la sécheresse",
+    "They planted drought-resistant trees.",
+    "Ils ont planté des arbres résistants à la sécheresse."
    ],
    [
     "sea level",
@@ -13430,15 +13582,21 @@
    ],
    [
     "wind turbine",
-    "éolienne"
+    "éolienne",
+    "You can see the wind turbine from our house.",
+    "On voit l'éolienne depuis notre maison."
    ],
    [
     "solar panel",
-    "panneau solaire"
+    "panneau solaire",
+    "We put a solar panel on the roof.",
+    "Nous avons installé un panneau solaire sur le toit."
    ],
    [
     "reduce waste",
-    "réduire les déchets"
+    "réduire les déchets",
+    "Bring your own bag to reduce waste.",
+    "Apporte ton propre sac pour réduire les déchets."
    ],
    [
     "eco-friendly",
@@ -13515,7 +13673,9 @@
    ],
    [
     "audience reaction",
-    "réaction du public"
+    "réaction du public",
+    "The actors were surprised by the audience reaction.",
+    "Les acteurs ont été surpris par la réaction du public."
    ],
    [
     "director",
@@ -13537,7 +13697,9 @@
    ],
    [
     "character development",
-    "évolution du personnage"
+    "évolution du personnage",
+    "The plot is good, but the character development is weak.",
+    "L'intrigue est bonne, mais l'évolution des personnages est faible."
    ],
    [
     "soundtrack",
@@ -13595,7 +13757,9 @@
    ],
    [
     "masterful",
-    "magistral"
+    "magistral",
+    "The pianist gave a masterful performance.",
+    "Le pianiste a donné une interprétation magistrale."
    ],
    [
     "heritage",
@@ -13617,11 +13781,15 @@
    ],
    [
     "festival lineup",
-    "programmation d'un festival"
+    "programmation d'un festival",
+    "The festival lineup includes three French bands.",
+    "La programmation du festival comprend trois groupes français."
    ],
    [
     "talent show",
-    "télé-crochet"
+    "télé-crochet",
+    "He won a talent show when he was twelve.",
+    "Il a gagné un télé-crochet à douze ans."
    ]
   ]
  },
@@ -13644,7 +13812,9 @@
    ],
    [
     "increase sharply",
-    "augmenter fortement"
+    "augmenter fortement",
+    "Prices increase sharply in summer.",
+    "Les prix augmentent fortement en été."
    ],
    [
     "decrease",
@@ -13654,11 +13824,15 @@
    ],
    [
     "drop sharply",
-    "chuter"
+    "chuter",
+    "Temperatures will drop sharply tonight.",
+    "Les températures vont chuter cette nuit."
    ],
    [
     "remain stable",
-    "rester stable"
+    "rester stable",
+    "Sales should remain stable this year.",
+    "Les ventes devraient rester stables cette année."
    ],
    [
     "fluctuate",
@@ -13740,7 +13914,9 @@
    ],
    [
     "gradual",
-    "progressif"
+    "progressif",
+    "There has been a gradual change in the climate.",
+    "Il y a eu un changement progressif du climat."
    ],
    [
     "gradually",
@@ -13786,7 +13962,9 @@
    ],
    [
     "estimate of",
-    "estimation de"
+    "estimation de",
+    "They gave us an estimate of the cost.",
+    "Ils nous ont donné une estimation du coût."
    ],
    [
     "total",
@@ -14189,7 +14367,9 @@
    ],
    [
     "break into",
-    "entrer par effraction"
+    "entrer par effraction",
+    "Someone tried to break into our garage.",
+    "Quelqu'un a essayé d'entrer par effraction dans notre garage."
    ],
    [
     "break out",
@@ -14265,7 +14445,9 @@
    ],
    [
     "iron out",
-    "régler (un problème)"
+    "régler (un problème)",
+    "We still have a few details to iron out.",
+    "Il nous reste quelques détails à régler."
    ],
    [
     "lay off",
@@ -14287,7 +14469,9 @@
    ],
    [
     "narrow down",
-    "réduire (un choix)"
+    "réduire (un choix)",
+    "We need to narrow down the list to three names.",
+    "Nous devons réduire la liste à trois noms."
    ],
    [
     "opt out",
@@ -14297,7 +14481,9 @@
    ],
    [
     "pull through",
-    "s'en sortir"
+    "s'en sortir",
+    "He was very ill, but the doctors say he will pull through.",
+    "Il était très malade, mais les médecins disent qu'il va s'en sortir."
    ],
    [
     "run into",
@@ -14307,7 +14493,9 @@
    ],
    [
     "set back",
-    "retarder"
+    "retarder",
+    "The bad weather could set back the project.",
+    "Le mauvais temps pourrait retarder le projet."
    ],
    [
     "settle down",
@@ -14384,19 +14572,27 @@
    ],
    [
     "do research",
-    "faire des recherches"
+    "faire des recherches",
+    "She went to Canada to do research on bears.",
+    "Elle est allée au Canada faire des recherches sur les ours."
    ],
    [
     "do damage",
-    "causer des dégâts"
+    "causer des dégâts",
+    "The storm could do damage to the roof.",
+    "La tempête pourrait causer des dégâts au toit."
    ],
    [
     "do someone a favour",
-    "rendre service"
+    "rendre service",
+    "It feels good to do someone a favour.",
+    "Ça fait du bien de rendre service à quelqu'un."
    ],
    [
     "take a risk",
-    "prendre un risque"
+    "prendre un risque",
+    "You sometimes have to take a risk to succeed.",
+    "Il faut parfois prendre un risque pour réussir."
    ],
    [
     "take advantage of",
@@ -14418,11 +14614,15 @@
    ],
    [
     "pay a visit",
-    "rendre visite"
+    "rendre visite",
+    "We should pay a visit to your grandmother.",
+    "Nous devrions rendre visite à ta grand-mère."
    ],
    [
     "pay a compliment",
-    "faire un compliment"
+    "faire un compliment",
+    "He rarely stops to pay a compliment.",
+    "Il prend rarement le temps de faire un compliment."
    ],
    [
     "keep a promise",
@@ -14444,11 +14644,15 @@
    ],
    [
     "raise awareness",
-    "sensibiliser"
+    "sensibiliser",
+    "The march aims to raise awareness of climate change.",
+    "La marche vise à sensibiliser au changement climatique."
    ],
    [
     "meet a deadline",
-    "respecter une échéance"
+    "respecter une échéance",
+    "We worked all weekend to meet a deadline.",
+    "Nous avons travaillé tout le week-end pour respecter une échéance."
    ],
    [
     "draw a conclusion",
@@ -14464,7 +14668,9 @@
    ],
    [
     "strong opinion",
-    "avis tranché"
+    "avis tranché",
+    "She has a strong opinion about everything.",
+    "Elle a un avis tranché sur tout."
    ],
    [
     "deeply moved",
@@ -14498,7 +14704,9 @@
    ],
    [
     "utterly ridiculous",
-    "complètement ridicule"
+    "complètement ridicule",
+    "That hat looks utterly ridiculous.",
+    "Ce chapeau est complètement ridicule."
    ],
    [
     "come to a decision",
@@ -14508,7 +14716,9 @@
    ],
    [
     "run a business",
-    "diriger une entreprise"
+    "diriger une entreprise",
+    "It takes courage to run a business.",
+    "Il faut du courage pour diriger une entreprise."
    ]
   ]
  },
@@ -14567,7 +14777,9 @@
    ],
    [
     "consequently",
-    "par conséquent"
+    "par conséquent",
+    "The road was closed; consequently, we arrived late.",
+    "La route était fermée ; par conséquent, nous sommes arrivés en retard."
    ],
    [
     "thus",
@@ -14589,7 +14801,9 @@
    ],
    [
     "otherwise stated",
-    "sauf indication contraire"
+    "sauf indication contraire",
+    "Unless otherwise stated, the museum is free.",
+    "Sauf indication contraire, le musée est gratuit."
    ],
    [
     "in addition",
@@ -14677,7 +14891,9 @@
    ],
    [
     "to sum up",
-    "pour résumer"
+    "pour résumer",
+    "To sum up, the project was a success.",
+    "Pour résumer, le projet a été une réussite."
    ],
    [
     "overall",
@@ -21793,7 +22009,9 @@
    ],
    [
     "battery charger",
-    "chargeur de batterie"
+    "chargeur de batterie",
+    "I left my battery charger at the hotel.",
+    "J'ai laissé mon chargeur de batterie à l'hôtel."
    ],
    [
     "scissors",
@@ -21990,7 +22208,9 @@
    ],
    [
     "voicemail",
-    "messagerie vocale"
+    "messagerie vocale",
+    "He left me a message on my voicemail.",
+    "Il m'a laissé un message sur ma messagerie vocale."
    ],
    [
     "leave a message",
@@ -22000,7 +22220,9 @@
    ],
    [
     "engaged tone",
-    "tonalité occupée"
+    "tonalité occupée",
+    "I called twice but I got the engaged tone.",
+    "J'ai appelé deux fois, mais j'ai eu la tonalité occupée."
    ],
    [
     "speaker",
@@ -22010,11 +22232,15 @@
    ],
    [
     "contact list",
-    "liste de contacts"
+    "liste de contacts",
+    "Your number isn't in my contact list.",
+    "Ton numéro n'est pas dans ma liste de contacts."
    ],
    [
     "missed call",
-    "appel manqué"
+    "appel manqué",
+    "I have a missed call from my sister.",
+    "J'ai un appel manqué de ma sœur."
    ],
    [
     "signal",
@@ -22024,7 +22250,9 @@
    ],
    [
     "top up",
-    "recharger (un forfait)"
+    "recharger (un forfait)",
+    "I need to top up my phone.",
+    "Je dois recharger mon forfait de téléphone."
    ],
    [
     "landline",
@@ -22046,7 +22274,9 @@
    ],
    [
     "speak up please",
-    "parlez plus fort s'il vous plaît"
+    "parlez plus fort s'il vous plaît",
+    "Speak up please, I can't hear you.",
+    "Parlez plus fort s'il vous plaît, je ne vous entends pas."
    ],
    [
     "wrong number",
@@ -22056,7 +22286,9 @@
    ],
    [
     "text back",
-    "répondre par SMS"
+    "répondre par SMS",
+    "She never answers calls, but she will text back.",
+    "Elle ne répond jamais aux appels, mais elle répondra par SMS."
    ],
    [
     "switch on",
@@ -22066,7 +22298,9 @@
    ],
    [
     "silent mode",
-    "mode silencieux"
+    "mode silencieux",
+    "Put your phone on silent mode in the cinema.",
+    "Mets ton téléphone en mode silencieux au cinéma."
    ],
    [
     "battery is dead",
@@ -22107,7 +22341,9 @@
    ],
    [
     "cosy",
-    "douillet"
+    "douillet",
+    "They live in a small but cosy flat.",
+    "Ils vivent dans un appartement petit mais douillet."
    ],
    [
     "historic",
@@ -22268,7 +22504,9 @@
    ],
    [
     "lift up",
-    "soulever"
+    "soulever",
+    "Can you lift up this box?",
+    "Tu peux soulever ce carton ?"
    ],
    [
     "nod",
@@ -22561,7 +22799,9 @@
    ],
    [
     "candle on a cake",
-    "bougie sur un gâteau"
+    "bougie sur un gâteau",
+    "There was only one candle on a cake for ten people.",
+    "Il n'y avait qu'une bougie sur un gâteau pour dix personnes."
    ]
   ]
  },
@@ -22578,11 +22818,15 @@
    ],
    [
     "homework help",
-    "aide aux devoirs"
+    "aide aux devoirs",
+    "The library offers free homework help.",
+    "La bibliothèque propose une aide aux devoirs gratuite."
    ],
    [
     "uniform rules",
-    "règles de l'uniforme"
+    "règles de l'uniforme",
+    "The uniform rules at my school are strict.",
+    "Les règles de l'uniforme sont strictes dans mon école."
    ],
    [
     "headteacher",
@@ -22640,7 +22884,9 @@
    ],
    [
     "fail an exam",
-    "rater un examen"
+    "rater un examen",
+    "It's not the end of the world to fail an exam.",
+    "Rater un examen, ce n'est pas la fin du monde."
    ],
    [
     "take notes",
@@ -22650,11 +22896,15 @@
    ],
    [
     "learn by heart",
-    "apprendre par cœur"
+    "apprendre par cœur",
+    "We had to learn by heart a short poem.",
+    "Nous avons dû apprendre par cœur un court poème."
    ],
    [
     "cheat on a test",
-    "tricher à un contrôle"
+    "tricher à un contrôle",
+    "He was caught trying to cheat on a test.",
+    "On l'a surpris en train d'essayer de tricher à un contrôle."
    ],
    [
     "absent",
@@ -22670,7 +22920,9 @@
    ],
    [
     "term holiday",
-    "vacances scolaires"
+    "vacances scolaires",
+    "We are going skiing during the term holiday.",
+    "Nous allons skier pendant les vacances scolaires."
    ],
    [
     "secondary school",
@@ -22686,11 +22938,15 @@
    ],
    [
     "subject choice",
-    "choix des matières"
+    "choix des matières",
+    "Talk to your teacher about your subject choice.",
+    "Parle à ton professeur de ton choix de matières."
    ],
    [
     "school trip",
-    "sortie scolaire"
+    "sortie scolaire",
+    "The school trip to London was great.",
+    "La sortie scolaire à Londres était géniale."
    ],
    [
     "textbook",
@@ -22749,7 +23005,9 @@
    ],
    [
     "help desk",
-    "service d'assistance"
+    "service d'assistance",
+    "Call the help desk if your computer is slow.",
+    "Appelle le service d'assistance si ton ordinateur est lent."
    ],
    [
     "complaint",
@@ -22783,7 +23041,9 @@
    ],
    [
     "fix a problem",
-    "régler un problème"
+    "régler un problème",
+    "It took me two hours to fix a problem with my bike.",
+    "Il m'a fallu deux heures pour régler un problème sur mon vélo."
    ],
    [
     "repair",
@@ -22793,19 +23053,27 @@
    ],
    [
     "replace a part",
-    "remplacer une pièce"
+    "remplacer une pièce",
+    "The mechanic had to replace a part of the engine.",
+    "Le mécanicien a dû remplacer une pièce du moteur."
    ],
    [
     "deal with a problem",
-    "gérer un problème"
+    "gérer un problème",
+    "You must deal with a problem before it grows.",
+    "Il faut gérer un problème avant qu'il ne grossisse."
    ],
    [
     "solve a mystery",
-    "résoudre un mystère"
+    "résoudre un mystère",
+    "The detective is trying to solve a mystery.",
+    "Le détective essaie de résoudre un mystère."
    ],
    [
     "avoid trouble",
-    "éviter les ennuis"
+    "éviter les ennuis",
+    "He stayed at home to avoid trouble.",
+    "Il est resté chez lui pour éviter les ennuis."
    ],
    [
     "get worse",
@@ -22827,7 +23095,9 @@
    ],
    [
     "calm the situation",
-    "calmer la situation"
+    "calmer la situation",
+    "A police officer tried to calm the situation.",
+    "Un policier a essayé de calmer la situation."
    ],
    [
     "ask for help",
@@ -22855,7 +23125,9 @@
    ],
    [
     "accident report",
-    "constat d'accident"
+    "constat d'accident",
+    "Both drivers signed the accident report.",
+    "Les deux conducteurs ont signé le constat d'accident."
    ],
    [
     "insurance",
@@ -22920,7 +23192,9 @@
    ],
    [
     "sink down",
-    "s'enfoncer"
+    "s'enfoncer",
+    "I just want to sink down into this armchair.",
+    "Je veux juste m'enfoncer dans ce fauteuil."
    ],
    [
     "roll",
@@ -22984,7 +23258,9 @@
    ],
    [
     "approach slowly",
-    "s'approcher lentement"
+    "s'approcher lentement",
+    "Approach slowly or the cat will run away.",
+    "Approche-toi lentement, sinon le chat va s'enfuir."
    ],
    [
     "flee",
@@ -23000,7 +23276,9 @@
    ],
    [
     "follow closely",
-    "suivre de près"
+    "suivre de près",
+    "The police car started to follow closely behind us.",
+    "La voiture de police a commencé à nous suivre de près."
    ],
    [
     "overtake",
@@ -23016,7 +23294,9 @@
    ],
    [
     "accelerate quickly",
-    "accélérer vite"
+    "accélérer vite",
+    "Electric cars can accelerate quickly.",
+    "Les voitures électriques peuvent accélérer vite."
    ],
    [
     "brake",
@@ -23063,11 +23343,15 @@
    ],
    [
     "detached house",
-    "maison individuelle"
+    "maison individuelle",
+    "They bought a detached house with a garden.",
+    "Ils ont acheté une maison individuelle avec un jardin."
    ],
    [
     "semi-detached house",
-    "maison jumelée"
+    "maison jumelée",
+    "We hear our neighbours because we live in a semi-detached house.",
+    "Nous entendons nos voisins parce que nous vivons dans une maison jumelée."
    ],
    [
     "terraced house",
@@ -23077,7 +23361,9 @@
    ],
    [
     "studio flat",
-    "studio"
+    "studio",
+    "The student rents a tiny studio flat.",
+    "L'étudiant loue un tout petit studio."
    ],
    [
     "basement",
@@ -23093,7 +23379,9 @@
    ],
    [
     "loft",
-    "mezzanine, loft"
+    "mezzanine, loft",
+    "We turned the loft into a bedroom.",
+    "Nous avons transformé la mezzanine en chambre."
    ],
    [
     "renovate",
@@ -23103,7 +23391,9 @@
    ],
    [
     "decorate a room",
-    "refaire une pièce"
+    "refaire une pièce",
+    "It took us a week to decorate a room for the baby.",
+    "Il nous a fallu une semaine pour refaire une pièce pour le bébé."
    ],
    [
     "plumber",
@@ -23149,15 +23439,21 @@
    ],
    [
     "mortgage loan",
-    "crédit immobilier"
+    "crédit immobilier",
+    "They asked the bank for a mortgage loan.",
+    "Ils ont demandé un crédit immobilier à la banque."
    ],
    [
     "neighbourhood watch",
-    "surveillance de quartier"
+    "surveillance de quartier",
+    "My uncle joined the neighbourhood watch.",
+    "Mon oncle a rejoint la surveillance de quartier."
    ],
    [
     "housemate",
-    "colocataire"
+    "colocataire",
+    "My housemate never washes the dishes.",
+    "Mon colocataire ne fait jamais la vaisselle."
    ],
    [
     "evict",
@@ -23198,7 +23494,9 @@
    ],
    [
     "receipt of payment",
-    "reçu de paiement"
+    "reçu de paiement",
+    "Please keep this receipt of payment.",
+    "Veuillez conserver ce reçu de paiement."
    ],
    [
     "warranty",
@@ -23280,7 +23578,9 @@
    ],
    [
     "loyalty card",
-    "carte de fidélité"
+    "carte de fidélité",
+    "Do you have a loyalty card for this shop?",
+    "Avez-vous une carte de fidélité pour ce magasin ?"
    ],
    [
     "checkout",
@@ -23302,19 +23602,27 @@
    ],
    [
     "instalment",
-    "versement échelonné"
+    "versement échelonné",
+    "I paid the last instalment for my car.",
+    "J'ai payé le dernier versement pour ma voiture."
    ],
    [
     "delivery charge",
-    "frais de livraison"
+    "frais de livraison",
+    "There is no delivery charge over fifty pounds.",
+    "Il n'y a pas de frais de livraison au-dessus de cinquante livres."
    ],
    [
     "track an order",
-    "suivre une commande"
+    "suivre une commande",
+    "You can track an order on their website.",
+    "On peut suivre une commande sur leur site."
    ],
    [
     "customer review",
-    "avis client"
+    "avis client",
+    "I always read at least one customer review before I buy.",
+    "Je lis toujours au moins un avis client avant d'acheter."
    ],
    [
     "impulse buy",
@@ -23324,7 +23632,9 @@
    ],
    [
     "shopaholic",
-    "accro du shopping"
+    "accro du shopping",
+    "My cousin is a shopaholic: she buys shoes every week.",
+    "Ma cousine est accro au shopping : elle achète des chaussures toutes les semaines."
    ],
    [
     "haggle",
@@ -23371,7 +23681,9 @@
    ],
    [
     "plastic bottle",
-    "bouteille en plastique"
+    "bouteille en plastique",
+    "Don't throw that plastic bottle on the ground.",
+    "Ne jette pas cette bouteille en plastique par terre."
    ],
    [
     "metal",
@@ -23405,7 +23717,9 @@
    ],
    [
     "glass bottle",
-    "bouteille en verre"
+    "bouteille en verre",
+    "The milk comes in a glass bottle.",
+    "Le lait est vendu dans une bouteille en verre."
    ],
    [
     "stone",
@@ -23457,7 +23771,9 @@
    ],
    [
     "fragile item",
-    "objet fragile"
+    "objet fragile",
+    "Wrap each fragile item in paper.",
+    "Emballe chaque objet fragile dans du papier."
    ],
    [
     "heavy",
@@ -23467,15 +23783,21 @@
    ],
    [
     "light weight",
-    "poids léger"
+    "poids léger",
+    "This laptop is popular for its light weight.",
+    "Cet ordinateur portable est apprécié pour son poids léger."
    ],
    [
     "flexible material",
-    "matériau souple"
+    "matériau souple",
+    "The shoes are made of a flexible material.",
+    "Les chaussures sont faites dans un matériau souple."
    ],
    [
     "transparent glass",
-    "verre transparent"
+    "verre transparent",
+    "The roof is made of transparent glass.",
+    "Le toit est en verre transparent."
    ],
    [
     "waterproof",
@@ -23498,11 +23820,15 @@
   "mots": [
    [
     "blockbuster",
-    "superproduction"
+    "superproduction",
+    "This summer's blockbuster cost two hundred million dollars.",
+    "La superproduction de l'été a coûté deux cents millions de dollars."
    ],
    [
     "box office",
-    "box-office"
+    "box-office",
+    "The film was a success at the box office.",
+    "Le film a été un succès au box-office."
    ],
    [
     "sequel",
@@ -23512,7 +23838,9 @@
    ],
    [
     "prequel",
-    "préquelle"
+    "préquelle",
+    "The prequel tells the story of the hero's childhood.",
+    "La préquelle raconte l'enfance du héros."
    ],
    [
     "remake",
@@ -23534,7 +23862,9 @@
    ],
    [
     "supporting role",
-    "second rôle"
+    "second rôle",
+    "She won a prize for her supporting role.",
+    "Elle a gagné un prix pour son second rôle."
    ],
    [
     "special effects",
@@ -23562,27 +23892,39 @@
    ],
    [
     "binge-watch",
-    "regarder en rafale"
+    "regarder en rafale",
+    "We plan to binge-watch the whole series this weekend.",
+    "Nous comptons regarder toute la série en rafale ce week-end."
    ],
    [
     "spoiler",
-    "divulgâcheur"
+    "divulgâcheur",
+    "Stop! I don't want to hear a spoiler.",
+    "Arrête ! Je ne veux pas entendre de divulgâcheur."
    ],
    [
     "cliffhanger",
-    "fin à suspense"
+    "fin à suspense",
+    "Every episode ends on a cliffhanger.",
+    "Chaque épisode se termine par une fin à suspense."
    ],
    [
     "plot hole",
-    "incohérence de scénario"
+    "incohérence de scénario",
+    "My friends found a huge plot hole in the film.",
+    "Mes amis ont trouvé une énorme incohérence de scénario dans le film."
    ],
    [
     "genre fiction",
-    "fiction de genre"
+    "fiction de genre",
+    "Crime novels are a type of genre fiction.",
+    "Les romans policiers sont un type de fiction de genre."
    ],
    [
     "thriller",
-    "thriller"
+    "thriller",
+    "I couldn't sleep after reading that thriller.",
+    "Je n'ai pas pu dormir après avoir lu ce thriller."
    ],
    [
     "horror film",
@@ -23604,19 +23946,27 @@
    ],
    [
     "animated film",
-    "film d'animation"
+    "film d'animation",
+    "The whole family loved the animated film.",
+    "Toute la famille a adoré le film d'animation."
    ],
    [
     "streaming platform",
-    "plateforme de streaming"
+    "plateforme de streaming",
+    "The series is on a new streaming platform.",
+    "La série est sur une nouvelle plateforme de streaming."
    ],
    [
     "season finale",
-    "dernier épisode de la saison"
+    "dernier épisode de la saison",
+    "Ten million people watched the season finale.",
+    "Dix millions de personnes ont regardé le dernier épisode de la saison."
    ],
    [
     "fan base",
-    "communauté de fans"
+    "communauté de fans",
+    "The band has a huge fan base in Japan.",
+    "Le groupe a une énorme communauté de fans au Japon."
    ],
    [
     "award",
@@ -23626,7 +23976,9 @@
    ],
    [
     "nominate",
-    "nommer (pour un prix)"
+    "nommer (pour un prix)",
+    "They want to nominate her for best actress.",
+    "Ils veulent la nommer pour le prix de la meilleure actrice."
    ]
   ]
  },
@@ -23697,19 +24049,27 @@
    ],
    [
     "opponent team",
-    "équipe adverse"
+    "équipe adverse",
+    "The opponent team scored in the first minute.",
+    "L'équipe adverse a marqué dès la première minute."
    ],
    [
     "home game",
-    "match à domicile"
+    "match à domicile",
+    "We have a home game on Saturday.",
+    "Nous avons un match à domicile samedi."
    ],
    [
     "away game",
-    "match à l'extérieur"
+    "match à l'extérieur",
+    "Hundreds of fans travelled to the away game.",
+    "Des centaines de supporters ont fait le voyage pour le match à l'extérieur."
    ],
    [
     "league table",
-    "classement"
+    "classement",
+    "Our team is at the top of the league table.",
+    "Notre équipe est en tête du classement."
    ],
    [
     "qualify",
@@ -23719,7 +24079,9 @@
    ],
    [
     "knock out",
-    "éliminer"
+    "éliminer",
+    "They hope to knock out the champions tonight.",
+    "Ils espèrent éliminer les champions ce soir."
    ],
    [
     "final whistle",
@@ -23729,7 +24091,9 @@
    ],
    [
     "training session",
-    "séance d'entraînement"
+    "séance d'entraînement",
+    "The training session starts at seven.",
+    "La séance d'entraînement commence à sept heures."
    ],
    [
     "fitness",
@@ -23745,7 +24109,9 @@
    ],
    [
     "sprint finish",
-    "sprint final"
+    "sprint final",
+    "She won the race after a sprint finish.",
+    "Elle a gagné la course après un sprint final."
    ],
    [
     "personal best",
@@ -23755,7 +24121,9 @@
    ],
    [
     "podium",
-    "podium"
+    "podium",
+    "He stood on the podium with his gold medal.",
+    "Il se tenait sur le podium avec sa médaille d'or."
    ],
    [
     "gold medal",
@@ -23765,7 +24133,9 @@
    ],
    [
     "hat-trick",
-    "coup du chapeau"
+    "coup du chapeau",
+    "The striker scored a hat-trick in the final.",
+    "L'attaquant a réussi un coup du chapeau en finale."
    ]
   ]
  },
@@ -24071,11 +24441,15 @@
    ],
    [
     "neighbourhood life",
-    "vie de quartier"
+    "vie de quartier",
+    "The market is at the heart of neighbourhood life.",
+    "Le marché est au cœur de la vie de quartier."
    ],
    [
     "leadership skills",
-    "qualités de leader"
+    "qualités de leader",
+    "The course helps you develop leadership skills.",
+    "La formation t'aide à développer des qualités de leader."
    ],
    [
     "kindness",
@@ -24122,7 +24496,9 @@
   "mots": [
    [
     "salary slip",
-    "fiche de paie"
+    "fiche de paie",
+    "The bank asked for my last salary slip.",
+    "La banque m'a demandé ma dernière fiche de paie."
    ],
    [
     "expenses",
@@ -24132,7 +24508,9 @@
    ],
    [
     "budget plan",
-    "plan budgétaire"
+    "plan budgétaire",
+    "We made a budget plan for the year.",
+    "Nous avons fait un plan budgétaire pour l'année."
    ],
    [
     "cut costs",
@@ -24154,7 +24532,9 @@
    ],
    [
     "deposit money",
-    "déposer de l'argent"
+    "déposer de l'argent",
+    "You can deposit money at this machine.",
+    "On peut déposer de l'argent à cette machine."
    ],
    [
     "transfer",
@@ -24164,7 +24544,9 @@
    ],
    [
     "overdraft",
-    "découvert"
+    "découvert",
+    "The bank charges me when I use my overdraft.",
+    "La banque me prend des frais quand j'utilise mon découvert."
    ],
    [
     "interest",
@@ -24174,7 +24556,9 @@
    ],
    [
     "loan repayment",
-    "remboursement de prêt"
+    "remboursement de prêt",
+    "My next loan repayment is due on Friday.",
+    "Mon prochain remboursement de prêt est dû vendredi."
    ],
    [
     "in debt",
@@ -24190,7 +24574,9 @@
    ],
    [
     "financial advice",
-    "conseil financier"
+    "conseil financier",
+    "She gives financial advice to young couples.",
+    "Elle donne des conseils financiers à de jeunes couples."
    ],
    [
     "pocket money",
@@ -24230,11 +24616,15 @@
    ],
    [
     "generous tip",
-    "pourboire généreux"
+    "pourboire généreux",
+    "We left the waiter a generous tip.",
+    "Nous avons laissé un pourboire généreux au serveur."
    ],
    [
     "fee-paying",
-    "payant"
+    "payant",
+    "His parents sent him to a fee-paying school.",
+    "Ses parents l'ont envoyé dans une école payante."
    ],
    [
     "free of charge",
@@ -24244,11 +24634,15 @@
    ],
    [
     "cash back",
-    "remboursement partiel"
+    "remboursement partiel",
+    "This card gives you cash back on your shopping.",
+    "Cette carte offre un remboursement partiel sur tes achats."
    ],
    [
     "pension fund",
-    "fonds de pension"
+    "fonds de pension",
+    "Part of my salary goes into a pension fund.",
+    "Une partie de mon salaire va dans un fonds de pension."
    ],
    [
     "investment fund",
@@ -26705,7 +27099,9 @@
    ],
    [
     "according to",
-    "selon"
+    "selon",
+    "According to my doctor, I should sleep more.",
+    "Selon mon médecin, je devrais dormir plus."
    ],
    [
     "several",
