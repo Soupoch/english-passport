@@ -1,6 +1,6 @@
 // Service worker : garde l'appli et son contenu en cache pour qu'elle marche même sans réseau.
 // Stratégie : on répond tout de suite avec le cache, et on le met à jour en arrière-plan.
-const VERSION = "20261222-122919";
+const VERSION = "20261222-124504";
 const PREFIXE = "english-passport-";   // jamais « english-quest- » : ce sont les caches de l'ancienne appli
 const CACHE = PREFIXE + VERSION;
 const CACHE_AUDIO = "ep-audio";   // sons (audio/*.mp3, nommés par leur contenu) : jamais vidé par une mise à jour (audit lot B)
