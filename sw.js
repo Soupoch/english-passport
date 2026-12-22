@@ -1,6 +1,6 @@
 // Service worker : garde l'appli et son contenu en cache pour qu'elle marche même sans réseau.
 // Stratégie : on répond tout de suite avec le cache, et on le met à jour en arrière-plan.
-const VERSION = "20261222-124504";
+const VERSION = "20261222-132456";
 const PREFIXE = "english-passport-";   // jamais « english-quest- » : ce sont les caches de l'ancienne appli
 const CACHE = PREFIXE + VERSION;
 const CACHE_AUDIO = "ep-audio";   // sons (audio/*.mp3, nommés par leur contenu) : jamais vidé par une mise à jour (audit lot B)
@@ -11,7 +11,7 @@ const FICHIERS = ["./", "index.html", "config.js", "manifest.webmanifest",
   "lecons.json", "vocab.json", "verbes.json", "histoires.json", "cine.json"];
 
 self.addEventListener("install", e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(FICHIERS)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(FICHIERS).then(() => c.add("reels.json").catch(() => {}))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", e => {
@@ -29,7 +29,7 @@ self.addEventListener("fetch", e => {
   }
   e.respondWith(caches.open(CACHE).then(async c => {
     const enCache = await c.match(e.request, { ignoreSearch: true });
-    const reseau = fetch(e.request).then(r => { if (r.ok) c.put(e.request, r.clone()); return r; }).catch(() => enCache);
+    const reseau = fetch(e.request).then(r => { if (r.ok) c.put(e.request, r.clone()); return r; }).catch(() => enCache || Response.error());
     return enCache || reseau;
   }));
 });
